@@ -1,0 +1,1 @@
+var e=[`Company Profile`,`Landing Page`,`E-Commerce`,`Web Application`,`UI/UX Design`,`Maintenance`],t=[`Menunggu`,`Diproses`,`Selesai`,`Dibatalkan`],n=[`Company Profile`,`Landing Page`,`E-Commerce`,`Web Application`,`UI/UX Design`,`Maintenance`,`Custom`];export{e as n,n as r,t};

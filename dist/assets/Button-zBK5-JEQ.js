@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-Bh1tDfsg.js";import{l as t,m as n}from"./index-CJtAp5Jc.js";var r=e(n(),1),i=t(),a=r.memo(function({variant:e=`primary`,size:t=`md`,fullWidth:n=!1,children:r,className:a=``,...o}){return(0,i.jsx)(`button`,{className:`btn btn-${e} btn-${t} ${n?`btn-full`:``} ${a}`,...o,children:r})});export{a as t};
